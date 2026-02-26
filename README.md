@@ -1,4 +1,4 @@
-# Nadila Fitri Noviardhana | Bachelor of Data Scienvce | Data Enthusiat 
+# Nadila Fitri Noviardhana | Bachelor of Data Science | Data Enthusiast 
 
 Hi, 
 Welcome to my GitHub corner! I'm a fresh Data Science graduate from Universitas Airlangga who graduated in 3.5 years with a GPA of 3.67/4.00. I truly believe that data rules the world and I'm here to be part of it!
