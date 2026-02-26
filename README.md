@@ -1,11 +1,23 @@
-## Nadila Fitri Noviardhana | Bachelor of Data Scienvce | Data Enthusiat 
+# Nadila Fitri Noviardhana | Bachelor of Data Scienvce | Data Enthusiat 
 
-Data rules the world and I'm here for it! 
+Hi, 
+Welcome to my GitHub corner! I'm a fresh Data Science graduate from Universitas Airlangga who graduated in 3.5 years with a GPA of 3.67/4.00. I truly believe that data rules the world and I'm here to be part of it!
 
-I recently graduated with a Bachelor of Data Science from Universitas Airlangga (GPA 3.67/4.00) in 3.5 years.
-I'm a persistent learner who sees the world through a data lens. For me, data isn't just numbers, it's stories waiting to be uncovered, patterns waiting to be found, and decisions waiting to be made smarter.
+## About Me
+🎓 Fresh Graduate in Data Science (Feb 2026)
+📈 GPA: 3.67/4.00 (graduated faster than usual!)
+💡 Mindset: I see the world through a data lens. For me, data isn't just numbers—it's stories waiting to be uncovered, patterns waiting to be found, and decisions waiting to be made smarter.
+🔍 Passionate about: Exploring messy datasets, learning new things every day, and turning raw information into meaningful insights.
+🌱 Currently: Looking for opportunities to apply my skills in the real world!
 
-Throughout my studies, I developed strong skills in data analysis, statistical thinking, and programming. I'm familiar with SQL, Python, and R, as well as tools like Excel, Minitab, and SPSS. But more than the technical skills, I genuinely love the process. Exploring messy datasets, learning new things every day, and turning raw information into meaningful insights. That's what excites me.
+## What You'll Find Here
+This GitHub is my data playground! You'll find:
+📊 Data analysis projects (cleaning, exploring, visualizing)
+🤖 Machine learning experiments
+📈 Statistical modeling practice
+🧪 Random data experiments that I find interesting
+📚 Learning notes and code from my coursework
+
 
 
 <!--
