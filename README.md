@@ -1,4 +1,12 @@
-## Hi there 👋
+## Nadila Fitri Noviardhana | Bachelor of Data Scienvce | Data Enthusiat 
+
+Data rules the world and I'm here for it! 
+
+I recently graduated with a Bachelor of Data Science from Universitas Airlangga (GPA 3.67/4.00) in 3.5 years.
+I'm a persistent learner who sees the world through a data lens. For me, data isn't just numbers, it's stories waiting to be uncovered, patterns waiting to be found, and decisions waiting to be made smarter.
+
+Throughout my studies, I developed strong skills in data analysis, statistical thinking, and programming. I'm familiar with SQL, Python, and R, as well as tools like Excel, Minitab, and SPSS. But more than the technical skills, I genuinely love the process. Exploring messy datasets, learning new things every day, and turning raw information into meaningful insights. That's what excites me.
+
 
 <!--
 **Nadilaftr/Nadilaftr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
